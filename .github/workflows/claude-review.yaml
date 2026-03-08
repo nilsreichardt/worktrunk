@@ -46,7 +46,6 @@ jobs:
         with:
           ref: refs/pull/${{ github.event.pull_request.number }}/merge
           fetch-depth: 0
-          token: ${{ secrets.WORKTRUNK_BOT_TOKEN }}
 
       - name: 📂 Checkout code (review response)
         if: github.event_name == 'pull_request_review'
